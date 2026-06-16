@@ -1,7 +1,6 @@
 # GymLytics 🏋️
 
-Real-time AI-powered exercise tracking using your webcam. Detects body pose, measures joint angles, and counts reps — no wearables needed.
-
+Real-time AI-powered exercise tracking using your webcam. Detects body pose, measures joint angles, and counts reps.
 ---
 
 ## Supported Exercises
